@@ -9,7 +9,7 @@
 # 最终镜像约 30MB（nginx:alpine + dist 静态文件）。
 
 # ---- 阶段 1：构建 ----
-FROM public.ecr.aws/docker/library/node:26.8.1-alpine3.23@sha256:871eb674ad6e692c91330a8959f1ce2f80ba3f445cdc54e306869d2ea265e42d AS builder
+FROM public.ecr.aws/docker/library/node:26.14.0-alpine3.23@sha256:b8c56f4bf34a261b6f580d6b0bc56cee3bd0271208a8457935d47d5778b411cc AS builder
 
 WORKDIR /app
 
